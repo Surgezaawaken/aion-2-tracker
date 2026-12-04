@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="AION 2 Daily Quest Tracker banner">
+<defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fffcf5"/><stop offset="1" stop-color="#f6f2ea"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#wash)"/>
+<circle cx="1010" cy="160" r="300" fill="#3f5f7a" fill-opacity=".10"/>
+<circle cx="1130" cy="500" r="190" fill="#7d8b6a" fill-opacity=".12"/>
+<rect x="96" y="118" width="64" height="5" rx="2.5" fill="#3f5f7a"/>
+<text x="96" y="251" fill="#23211c" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">AION 2 Daily</text><text x="96" y="349" fill="#23211c" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Quest Tracker</text>
+<text x="96" y="415" fill="#6a655c" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="24">Daily quests, resets and boss windows for AION 2</text>
+<text x="96" y="548" fill="#6a655c" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="17" letter-spacing=".4">Version 1.0.0  ·  Windows</text>
+</svg>

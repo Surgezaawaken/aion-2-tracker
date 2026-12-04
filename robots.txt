@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://surgezaawaken.github.io/aion-2-tracker/sitemap.xml
