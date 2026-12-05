@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://surgezaawaken.github.io/aion-2-tracker/"><img src="assets/hero.svg" alt="AION 2 Tracker panel preview" width="920"></a>
+<a href="https://surgezaawaken.github.io/aion-2-tracker/"><img src="assets/hero.svg" alt="AION 2 Tracker preview banner" width="920"></a>
 </div>
 
 ## Purpose
@@ -71,34 +71,24 @@ Single-player and offline only, and that is not a limitation of the build so muc
 ## Questions
 
 <details>
-<summary>Does the aion 2 tracker connect to the game?</summary>
+<summary>Which AION 2 version does this work with?</summary>
 
-No. You type quests, characters and boss hours yourself, and the tool keeps the counts, the reset countdowns and the milestone dates. Nothing is read from the client or sent anywhere.
+The panel is not wired into the AION 2 binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>How are reset timers calculated?</summary>
+<summary>Will AION 2 online protection notice AION 2 Tracker?</summary>
 
-You enter the daily and weekly reset hour your server uses, plus a local offset if you play on a different region. The rail counts down to the next flip and rolls the boards over when it passes.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits AION 2 files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>Can I track more than one character?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-Yes. Add each character separately and mark the ones you are actively playing. Milestones, resource tallies and quest ticks stay attached to the character you selected on the rail. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Everything lives in a data folder next to AION 2 Tracker itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>What happens to a quest when the reset passes?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-Daily rows clear their ticks and keep a short history line, so you can see how many days in a row you finished the board. Weekly rows hold until their own reset arrives.
-</details>
-<details>
-<summary>How do world boss windows work?</summary>
-
-Each boss row stores a spawn hour, a channel and a note. The rail sorts rows by the next time they come up, and a window stays visible after it opens until you dismiss it.
-</details>
-<details>
-<summary>Does it work without an internet connection?</summary>
-
-Everything you enter is stored on the machine you use, so boards, timers and tallies keep working without a connection. Boss hours and reset hours are whatever you last typed in.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Fine print
