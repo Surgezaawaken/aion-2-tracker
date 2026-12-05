@@ -1,6 +1,6 @@
 <div align="center">
-<h1>AION 2 Daily Quest Tracker</h1>
-<p><strong>Windows companion for aion 2 tracker</strong></p>
+<h1>AION 2 Tracker</h1>
+<p><strong>Single-player utility for aion 2 tracker</strong></p>
 <p>Daily quests, weekly objectives, reset moments, boss windows and character milestones.</p>
 
 <a href="https://surgezaawaken.github.io/aion-2-tracker/#download"><img src="https://img.shields.io/badge/get-the%20build-3f5f7a?style=flat-square" alt="Get the build"></a>
@@ -9,105 +9,100 @@
 <img src="https://img.shields.io/badge/license-MIT-3f5f7a?style=flat-square" alt="MIT license">
 </div>
 
-## At a glance
+<div align="center">
+<a href="https://surgezaawaken.github.io/aion-2-tracker/"><img src="assets/hero.svg" alt="AION 2 Tracker panel preview" width="920"></a>
+</div>
 
-AION 2 Daily Quest Tracker covers **aion 2 tracker** as a local desktop tool. Six jobs, one window, nothing that phones home. Profiles live next to the app, updates replace one archive, and the whole thing assumes an offline, single-player session.
+## Purpose
 
-## Quick start
+AION 2 Tracker is a compact Windows companion aimed at **aion 2 tracker**. It reads and writes only your own files, targets single-player use, and leaves multiplayer traffic completely alone.
 
-1. **Add your characters.** Type each character name and level into the rail, then pick the ones you play this week.
-2. **Fill the daily and weekly boards.** Tick quests as you finish them and the counter updates.
-3. **Set the boss windows.** Give each world boss a spawn hour and the channel you plan to use.
+## Getting the build
 
-That is the whole flow - no second launcher, no background agent, no follow-up download.
+The release lives at [https://surgezaawaken.github.io/aion-2-tracker/](https://surgezaawaken.github.io/aion-2-tracker/). Download, unzip, run. The same page is refreshed when 1.0.0 moves on.
 
-## The reasoning
-
-Most tools in this space bury the useful part under installers, dashboards and upsells. This project keeps one build, a short setup and a clear list of what it does.
-
-- **Local data.** Entries never leave the machine.
-- **Readable state.** Every toggle shows its current value without a second window.
-- **Quiet by default.** No notifications, no autostart clutter.
+Windows may ask for elevation once, when the app writes its settings folder for the first time. Decline and it still runs, it just cannot save.
 
 ## Inside the panel
 
 | Feature | What it does |
 |---|---|
-| **Daily quest board** | The daily board lists every AION 2 quest you have picked up, grouped by region, with a tick column, a reward note. |
-| **Weekly objectives** | A separate weekly column holds the longer objectives, showing how many of seven days you have contributed and what remains before the. |
-| **Reset timers** | Countdowns to the next daily and weekly reset run on the rail, and you can set your own local offset so the. |
-| **World boss windows** | Each world boss gets a row with its spawn window, the channel you plan to join and a short note on the. |
-| **Character milestones** | Milestone cards track level steps, gear goals and story chapters per character, with a done date so you can see which alt. |
-| **Resource tallies** | Kinah, potions and crafting materials get simple running tallies against a target you type in, and the bar turns quiet grey once. |
+| **Daily quest board** | The daily board lists every AION 2 quest you have picked up, grouped by region, with a tick column, a reward note and a counter that clears at each reset. |
+| **Weekly objectives** | A separate weekly column holds the longer objectives, showing how many of seven days you have contributed and what remains before the week rolls over. |
+| **Reset timers** | Countdowns to the next daily and weekly reset run on the rail, and you can set your own local offset so the numbers match the hour your server actually flips. |
+| **World boss windows** | Each world boss gets a row with its spawn window, the channel you plan to join and a short note on the drop you are chasing, so you can plan an evening. |
+| **Character milestones** | Milestone cards track level steps, gear goals and story chapters per character, with a done date so you can see which alt is lagging behind. |
+| **Resource tallies** | Kinah, potions and crafting materials get simple running tallies against a target you type in, and the bar turns quiet grey once the number is met. |
 
-## System needs
+## Design choices
+
+The brief was short: cover one query well, keep the file count low, and explain every switch in plain words. Everything that did not fit that brief was left out.
+
+- **Small surface.** One window, one build, no bundled extras.
+- **Plain files.** Profiles are stored where you can back them up yourself.
+- **Reversible.** Any change can be undone before the next launch.
+
+## From archive to panel
+
+1. **Add your characters.** Type each character name and level into the rail, then pick the ones you play this week. Every board, timer and milestone view filters to that selection.
+2. **Fill the daily and weekly boards.** Tick quests as you finish them and the counter updates. Weekly rows keep their own tally, so a Tuesday evening shows exactly what is left before reset.
+3. **Set the boss windows.** Give each world boss a spawn hour and the channel you plan to use. The rail sorts the list by time, so the next window sits at the top.
+
+Start the app, adjust what you need, then launch normally. Close the panel whenever you like; the profile is already saved.
+
+## Fair use
+
+- This is a planning aid: it reads nothing from the game and changes nothing inside it.
+- Reset hours and boss windows follow the schedule you enter; check them against your server after a patch.
+- Keep notes about your own characters; do not paste account details or anything another player owns.
+- One copy per player, for personal use. Do not resell the build or bundle it with paid services.
+- Report a wrong boss hour or a broken reset count on the issue page so the schedule table can be corrected.
+
+Single-player and offline only, and that is not a limitation of the build so much as the point of it. Server modes are simply not addressed.
+
+## What you need
 
 | Item | Detail |
 |---|---|
 | System | Windows 10 or Windows 11, 64-bit |
-| Disk | A few hundred megabytes for the build and saved entries |
+| Storage | A few hundred megabytes for the build and saved entries |
 | Runtime | No separate runtime or subscription |
-| Windows 10 or Windows 11, 64-bit |
-| A display at 1280 pixels wide or more |
-| A mouse or touchpad for ticking rows and. |
-| The AION 2 client does not need to. |
-| Your server reset hour and world boss times. |
 
-## Obtaining the app
-
-Downloads come from the project page: [https://surgezaawaken.github.io/aion-2-tracker/](https://surgezaawaken.github.io/aion-2-tracker/). Pick the build, keep the file, unzip to a folder you control. The link tracks version 1.0.0.
-
-Launch normally first. If the settings folder is read-only, close the app, run it as administrator once, and let it create the folder.
-
-## Safety and limits
-
-- This is a planning aid: it reads nothing from the game and changes nothing inside it.
-- Reset hours and boss windows follow the schedule you enter; check them against your server after.
-- Keep notes about your own characters; do not paste account details or anything another player owns.
-- One copy per player, for personal use. Do not resell the build or bundle it with.
-- Report a wrong boss hour or a broken reset count on the issue page so the.
-
-Scope is local play: no multiplayer traffic, no server changes, no bypass of ownership checks.
-
-## Notes and answers
+## Questions
 
 <details>
 <summary>Does the aion 2 tracker connect to the game?</summary>
 
-No. You type quests, characters and boss hours yourself, and the tool keeps the counts, the reset countdowns and the milestone dates.
+No. You type quests, characters and boss hours yourself, and the tool keeps the counts, the reset countdowns and the milestone dates. Nothing is read from the client or sent anywhere.
 </details>
 <details>
 <summary>How are reset timers calculated?</summary>
 
-You enter the daily and weekly reset hour your server uses, plus a local offset if you play on a different region.
+You enter the daily and weekly reset hour your server uses, plus a local offset if you play on a different region. The rail counts down to the next flip and rolls the boards over when it passes.
 </details>
 <details>
 <summary>Can I track more than one character?</summary>
 
-Yes. Add each character separately and mark the ones you are actively playing. Milestones, resource tallies and quest ticks stay attached to the character you selected.
+Yes. Add each character separately and mark the ones you are actively playing. Milestones, resource tallies and quest ticks stay attached to the character you selected on the rail. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
 </details>
 <details>
 <summary>What happens to a quest when the reset passes?</summary>
 
-Daily rows clear their ticks and keep a short history line, so you can see how many days in a row you finished the board.
+Daily rows clear their ticks and keep a short history line, so you can see how many days in a row you finished the board. Weekly rows hold until their own reset arrives.
 </details>
 <details>
 <summary>How do world boss windows work?</summary>
 
-Each boss row stores a spawn hour, a channel and a note. The rail sorts rows by the next time they come up, and a window.
+Each boss row stores a spawn hour, a channel and a note. The rail sorts rows by the next time they come up, and a window stays visible after it opens until you dismiss it.
 </details>
 <details>
 <summary>Does it work without an internet connection?</summary>
 
-Everything you enter is stored on the machine you use, so boards, timers and tallies keep working without a connection.
+Everything you enter is stored on the machine you use, so boards, timers and tallies keep working without a connection. Boss hours and reset hours are whatever you last typed in.
 </details>
 
-## Not affiliated
+## Fine print
 
-AION 2 Daily Quest Tracker is an independent project. It is not affiliated with, endorsed by, or sponsored by any game publisher. Game names and trademarks belong to their respective owners. Use the utility in the modes the game allows and keep a backup of your configuration before changing anything.
+This is an independent utility with no approval from any publisher. Titles are named for compatibility only and remain trademarks of their owners. Back up your configuration before editing it.
 
-## What the page answers
-
-aion 2 tracker, aion 2 daily quest tracker, aion 2 weekly quest checklist, aion 2 world boss timer, aion 2 reset timer, aion 2 character progress tracker, aion 2 quest planner for windows, aion-2, aion-2-tracker, daily-quests, weekly-objectives, reset-timers, world-boss-timer, character-progress, quest-checklist, mmorpg, windows-app
-
-<sub>1.0.0 - 2026 - MIT licensed</sub>
+<sub>Version 1.0.0 · 2026 · MIT License</sub>

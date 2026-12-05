@@ -1,6 +1,6 @@
 # Security
 
-AION 2 Daily Quest Tracker is a local, offline utility. It does not collect analytics and does not
+AION 2 Tracker is a local, offline utility. It does not collect analytics and does not
 send game data anywhere.
 
 ## Reporting
